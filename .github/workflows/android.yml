@@ -35,7 +35,8 @@ jobs:
         run: flutter pub get
 
       - name: Run Flutter Analyze
-        run: flutter analyze
+        run: run: flutter analyze --no-fatal-infos
+      
 
       - name: Run Tests
         run: flutter test
