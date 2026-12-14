@@ -43,7 +43,7 @@ class ExpenseItem extends StatelessWidget {
             ),
             const SizedBox(height: 4),
             Row(
-              mainAxisAlignment: MainAxisAlignment.between,
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text('₹${expense.amount.toStringAsFixed(2)}'),
                 Row(
